@@ -1,0 +1,16 @@
+# Build artifacts (binaries are released via GitHub Releases, not committed)
+dist/
+build/
+*.exe
+*.zip
+
+# Config with credentials
+config.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
